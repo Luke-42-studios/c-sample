@@ -50,6 +50,11 @@ Plans:
 2. User can step through code using step over, step into, and step out commands
 3. User can view variable values while paused in the debugger
 
+**Plans:** 1 plan
+
+Plans:
+- [ ] 02-01-PLAN.md — Enable LazyVim DAP extras for C debugging
+
 ---
 
 ### Phase 3 - Neovim Workflow
@@ -75,7 +80,7 @@ Plans:
 | Phase | Status | Progress |
 |-------|--------|----------|
 | 1 - Basic Build | Complete | ██████████ 100% |
-| 2 - Debug Core | Not Started | ░░░░░░░░░░ 0% |
+| 2 - Debug Core | Planned | ░░░░░░░░░░ 0% |
 | 3 - Neovim Workflow | Not Started | ░░░░░░░░░░ 0% |
 
 ---
