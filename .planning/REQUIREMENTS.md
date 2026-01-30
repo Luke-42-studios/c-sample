@@ -44,20 +44,20 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BUILD-01 | Phase 1 | Pending |
-| BUILD-02 | Phase 1 | Pending |
-| DEBUG-01 | Phase 2 | Pending |
-| DEBUG-02 | Phase 2 | Pending |
-| DEBUG-03 | Phase 2 | Pending |
-| NEOV-01 | Phase 3 | Pending |
-| NEOV-02 | Phase 3 | Pending |
-| NEOV-03 | Phase 3 | Pending |
+| BUILD-01 | Phase 1 - Basic Build | Pending |
+| BUILD-02 | Phase 1 - Basic Build | Pending |
+| DEBUG-01 | Phase 2 - Debug Core | Pending |
+| DEBUG-02 | Phase 2 - Debug Core | Pending |
+| DEBUG-03 | Phase 2 - Debug Core | Pending |
+| NEOV-01 | Phase 3 - Neovim Workflow | Pending |
+| NEOV-02 | Phase 3 - Neovim Workflow | Pending |
+| NEOV-03 | Phase 3 - Neovim Workflow | Pending |
 
 **Coverage:**
 - v1 requirements: 8 total
-- Mapped to phases: 0
-- Unmapped: 8 ⚠️
+- Mapped to phases: 8 ✓
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-01-30*
-*Last updated: 2026-01-30 after initial definition*
+*Last updated: 2026-01-30 after roadmap creation*
