@@ -1,12 +1,12 @@
-# Roadmap: C Neovim Development Setup
+# Roadmap: C Development Setup
 
 **Created:** 2026-01-30
 **Depth:** Quick
-**Phases:** 3
+**Phases:** 2
 
 ## Overview
 
-This roadmap builds a complete C development workflow within neovim. We start with a basic C99 hello world application that compiles and runs, then add debugging capabilities (breakpoints, step-through, variable inspection), and finally integrate everything into neovim with :make, quick run bindings, and nvim-dap plugin.
+This roadmap builds a complete C development workflow using VS Code. We start with a basic C99 hello world application that compiles and runs, then add VS Code integration for compiling, running, and debugging with breakpoints, step-through, and variable inspection.
 
 ---
 
@@ -34,44 +34,30 @@ Plans:
 
 ---
 
-### Phase 2 - Debug Core
+### Phase 2 - VS Code Workflow
 
-**Goal:** User can debug the application with breakpoints, step-through, and variable inspection.
+**Goal:** User can compile, run, and debug C applications from within VS Code.
 
 **Dependencies:** Phase 1 (must have working binary)
 
 **Requirements:**
+- VSCODE-01: Compile C code from VS Code
+- VSCODE-02: Run the compiled binary from VS Code
 - DEBUG-01: Set breakpoints in source code
 - DEBUG-02: Step through code (step over, step into, step out)
 - DEBUG-03: Inspect variables during debug session
 
 **Success Criteria:**
-1. User can set a breakpoint and execution stops at that line
-2. User can step through code using step over, step into, and step out commands
-3. User can view variable values while paused in the debugger
+1. User can compile from VS Code (build task or terminal)
+2. User can run the application from VS Code
+3. User can set a breakpoint and execution stops at that line
+4. User can step through code using step over, step into, and step out
+5. User can view variable values while paused in the debugger
 
-**Plans:** 1 plan
+**Plans:** 0 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Enable LazyVim DAP extras for C debugging
-
----
-
-### Phase 3 - Neovim Workflow
-
-**Goal:** All compile, run, and debug actions are available within neovim.
-
-**Dependencies:** Phase 1 (for compile/run), Phase 2 (for debugging)
-
-**Requirements:**
-- NEOV-01: Compile with `:make` command in neovim
-- NEOV-02: Quick run binding to execute application
-- NEOV-03: nvim-dap plugin integration for debugging
-
-**Success Criteria:**
-1. User can compile by running `:make` in neovim
-2. User can run the application with a quick key binding from neovim
-3. User can set breakpoints and debug from within neovim using nvim-dap
+- [ ] TBD (run /gsd:plan-phase 2 to create plans)
 
 ---
 
@@ -80,8 +66,7 @@ Plans:
 | Phase | Status | Progress |
 |-------|--------|----------|
 | 1 - Basic Build | Complete | ██████████ 100% |
-| 2 - Debug Core | Planned | ░░░░░░░░░░ 0% |
-| 3 - Neovim Workflow | Not Started | ░░░░░░░░░░ 0% |
+| 2 - VS Code Workflow | Not Started | ░░░░░░░░░░ 0% |
 
 ---
 

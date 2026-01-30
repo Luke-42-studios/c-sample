@@ -4,17 +4,17 @@
 
 See: .planning/PROJECT.md (updated 2026-01-30)
 
-**Core value:** Learn C development with a complete neovim-based development environment that supports compiling, running, and debugging with breakpoints and step-through capabilities.
-**Current focus:** Phase 2 - Debug Core
+**Core value:** Learn C development with a complete VS Code-based development environment that supports compiling, running, and debugging with breakpoints and step-through capabilities.
+**Current focus:** Phase 2 - VS Code Workflow
 
 ## Current Position
 
-Phase: 1 of 3 (Basic Build)
+Phase: 1 of 2 (Basic Build)
 Plan: 1 of 1
 Status: Phase 1 verified ✓, ready for Phase 2
-Last activity: 2026-01-30 — Phase 1 executed and verified
+Last activity: 2026-01-30 — Switched from neovim to VS Code workflow
 
-Progress: ███░░░░░░░ 33%
+Progress: █████░░░░░ 50%
 
 ## Performance Metrics
 
@@ -28,8 +28,7 @@ Progress: ███░░░░░░░ 33%
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1 - Basic Build | 1 | 1 min | 1 min |
-| 2 - Debug Core | 0 | 0 | - |
-| 3 - Neovim Workflow | 0 | 0 | - |
+| 2 - VS Code Workflow | 0 | 0 | - |
 
 **Recent Trend:**
 - Last 5 plans: 1 min
@@ -47,6 +46,12 @@ Recent decisions affecting current work:
 - Used `int main(void)` for proper C99 style
 - Included `-g` debug flag in all builds for Phase 2 debugger support
 - Used `-Wall -Wextra` for strict warning compliance
+- Switched from neovim to VS Code workflow (neovim learning curve too steep for now)
+
+### Roadmap Evolution
+
+- Removed Phase 2 (Debug Core - nvim-dap) and Phase 3 (Neovim Workflow)
+- Created new Phase 2 (VS Code Workflow) combining compile/run/debug in VS Code
 
 ### Pending Todos
 
@@ -59,5 +64,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-30
-Stopped at: Phase 1 complete and verified, ready to plan Phase 2
+Stopped at: Roadmap updated, ready to plan Phase 2 (VS Code Workflow)
 Resume file: None
