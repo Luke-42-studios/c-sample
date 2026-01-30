@@ -54,10 +54,11 @@ Plans:
 4. User can step through code using step over, step into, and step out
 5. User can view variable values while paused in the debugger
 
-**Plans:** 0 plans
+**Plans:** 2 plans
 
 Plans:
-- [ ] TBD (run /gsd:plan-phase 2 to create plans)
+- [ ] 02-01-PLAN.md — Install GDB, C/C++ extension, and create VS Code config files
+- [ ] 02-02-PLAN.md — Verify complete workflow (compile, run, debug)
 
 ---
 
