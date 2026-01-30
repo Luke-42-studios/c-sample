@@ -27,6 +27,11 @@ This roadmap builds a complete C development workflow within neovim. We start wi
 2. User can run the binary and see "Hello, World!" output
 3. Compilation and execution work consistently across rebuilds
 
+**Plans:** 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Create C99 hello world with Makefile and verify build/run
+
 ---
 
 ### Phase 2 - Debug Core
@@ -69,7 +74,7 @@ This roadmap builds a complete C development workflow within neovim. We start wi
 
 | Phase | Status | Progress |
 |-------|--------|----------|
-| 1 - Basic Build | Not Started | ████████░░ 0% |
+| 1 - Basic Build | Planned | ░░░░░░░░░░ 0% |
 | 2 - Debug Core | Not Started | ░░░░░░░░░░ 0% |
 | 3 - Neovim Workflow | Not Started | ░░░░░░░░░░ 0% |
 
