@@ -30,7 +30,7 @@ This roadmap builds a complete C development workflow within neovim. We start wi
 **Plans:** 1 plan
 
 Plans:
-- [ ] 01-01-PLAN.md — Create C99 hello world with Makefile and verify build/run
+- [x] 01-01-PLAN.md — Create C99 hello world with Makefile and verify build/run
 
 ---
 
@@ -74,7 +74,7 @@ Plans:
 
 | Phase | Status | Progress |
 |-------|--------|----------|
-| 1 - Basic Build | Planned | ░░░░░░░░░░ 0% |
+| 1 - Basic Build | Complete | ██████████ 100% |
 | 2 - Debug Core | Not Started | ░░░░░░░░░░ 0% |
 | 3 - Neovim Workflow | Not Started | ░░░░░░░░░░ 0% |
 

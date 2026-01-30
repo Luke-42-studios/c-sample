@@ -9,8 +9,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Build & Run
 
-- [ ] **BUILD-01**: Compile C99 hello world application
-- [ ] **BUILD-02**: Run the compiled binary and see output
+- [x] **BUILD-01**: Compile C99 hello world application
+- [x] **BUILD-02**: Run the compiled binary and see output
 
 ### Debugging
 
@@ -44,8 +44,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BUILD-01 | Phase 1 - Basic Build | Pending |
-| BUILD-02 | Phase 1 - Basic Build | Pending |
+| BUILD-01 | Phase 1 - Basic Build | Complete |
+| BUILD-02 | Phase 1 - Basic Build | Complete |
 | DEBUG-01 | Phase 2 - Debug Core | Pending |
 | DEBUG-02 | Phase 2 - Debug Core | Pending |
 | DEBUG-03 | Phase 2 - Debug Core | Pending |
